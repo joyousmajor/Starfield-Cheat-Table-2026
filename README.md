@@ -7,7 +7,7 @@
 
 ---
 
-## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Starfield%20Cheat%20Table%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/starfield-cheat-table)
+## [![Download Button](https://img.shields.io/badge/DOWNLOAD-Starfield%20Cheat%20Table%202026-brightgreen?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ---
 
@@ -62,7 +62,7 @@
 
 ### Step 1 — Download
 
-[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://direct-ee.com/starfield-cheat-table)
+[![Download Now](https://img.shields.io/badge/%E2%AC%87_DOWNLOAD-Click_Here-blue?style=for-the-badge&logo=download&logoColor=white)](https://sites.google.com/view/archive-pack/download)
 
 ### Step 2 — Extract
 
